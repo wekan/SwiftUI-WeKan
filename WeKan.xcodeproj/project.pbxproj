@@ -7,7 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		8BE4D8152755067A0028C75B /* TrelloCloneApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8BE4D8142755067A0028C75B /* TrelloCloneApp.swift */; };
+		8BE4D8152755067A0028C75B /* WeKanApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8BE4D8142755067A0028C75B /* WeKanApp.swift */; };
 		8BE4D8192755067C0028C75B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 8BE4D8182755067C0028C75B /* Assets.xcassets */; };
 		8BE4D81C2755067C0028C75B /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 8BE4D81B2755067C0028C75B /* Preview Assets.xcassets */; };
 		8BE4D824275506A70028C75B /* Card.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8BE4D823275506A70028C75B /* Card.swift */; };
@@ -24,8 +24,8 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		8BE4D8112755067A0028C75B /* TrelloClone.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TrelloClone.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		8BE4D8142755067A0028C75B /* TrelloCloneApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrelloCloneApp.swift; sourceTree = "<group>"; };
+		8BE4D8112755067A0028C75B /* WeKan.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WeKan.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		8BE4D8142755067A0028C75B /* WeKanApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeKanApp.swift; sourceTree = "<group>"; };
 		8BE4D8182755067C0028C75B /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		8BE4D81B2755067C0028C75B /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
 		8BE4D823275506A70028C75B /* Card.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Card.swift; sourceTree = "<group>"; };
@@ -56,7 +56,7 @@
 		8BE4D8082755067A0028C75B = {
 			isa = PBXGroup;
 			children = (
-				8BE4D8132755067A0028C75B /* TrelloClone */,
+				8BE4D8132755067A0028C75B /* WeKan */,
 				8BE4D8122755067A0028C75B /* Products */,
 			);
 			sourceTree = "<group>";
@@ -64,22 +64,22 @@
 		8BE4D8122755067A0028C75B /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				8BE4D8112755067A0028C75B /* TrelloClone.app */,
+				8BE4D8112755067A0028C75B /* WeKan.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
 		};
-		8BE4D8132755067A0028C75B /* TrelloClone */ = {
+		8BE4D8132755067A0028C75B /* WeKan */ = {
 			isa = PBXGroup;
 			children = (
 				8BE4D829275528220028C75B /* Info.plist */,
-				8BE4D8142755067A0028C75B /* TrelloCloneApp.swift */,
+				8BE4D8142755067A0028C75B /* WeKanApp.swift */,
 				8BE4D836275659650028C75B /* Views */,
 				8BE4D822275506950028C75B /* Models */,
 				8BE4D8182755067C0028C75B /* Assets.xcassets */,
 				8BE4D81A2755067C0028C75B /* Preview Content */,
 			);
-			path = TrelloClone;
+			path = WeKan;
 			sourceTree = "<group>";
 		};
 		8BE4D81A2755067C0028C75B /* Preview Content */ = {
@@ -117,9 +117,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		8BE4D8102755067A0028C75B /* TrelloClone */ = {
+		8BE4D8102755067A0028C75B /* WeKan */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 8BE4D81F2755067C0028C75B /* Build configuration list for PBXNativeTarget "TrelloClone" */;
+			buildConfigurationList = 8BE4D81F2755067C0028C75B /* Build configuration list for PBXNativeTarget "WeKan" */;
 			buildPhases = (
 				8BE4D80D2755067A0028C75B /* Sources */,
 				8BE4D80E2755067A0028C75B /* Frameworks */,
@@ -129,12 +129,12 @@
 			);
 			dependencies = (
 			);
-			name = TrelloClone;
+			name = WeKan;
 			packageProductDependencies = (
 				8BE4D84127566AD00028C75B /* Introspect */,
 			);
-			productName = TrelloClone;
-			productReference = 8BE4D8112755067A0028C75B /* TrelloClone.app */;
+			productName = WeKan;
+			productReference = 8BE4D8112755067A0028C75B /* WeKan.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -152,7 +152,7 @@
 					};
 				};
 			};
-			buildConfigurationList = 8BE4D80C2755067A0028C75B /* Build configuration list for PBXProject "TrelloClone" */;
+			buildConfigurationList = 8BE4D80C2755067A0028C75B /* Build configuration list for PBXProject "WeKan" */;
 			compatibilityVersion = "Xcode 13.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
@@ -168,7 +168,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				8BE4D8102755067A0028C75B /* TrelloClone */,
+				8BE4D8102755067A0028C75B /* WeKan */,
 			);
 		};
 /* End PBXProject section */
@@ -200,7 +200,7 @@
 				8BE4D826275507990028C75B /* BoardList.swift in Sources */,
 				8BE4D83C275664A10028C75B /* CardView.swift in Sources */,
 				8BE4D846275678570028C75B /* View+AlertTextField.swift in Sources */,
-				8BE4D8152755067A0028C75B /* TrelloCloneApp.swift in Sources */,
+				8BE4D8152755067A0028C75B /* WeKanApp.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -330,22 +330,24 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_ASSET_PATHS = "\"TrelloClone/Preview Content\"";
-				DEVELOPMENT_TEAM = 5C2XD9H2JS;
+				DEVELOPMENT_ASSET_PATHS = "\"WeKan/Preview Content\"";
+				DEVELOPMENT_TEAM = 6XDFPM4SYN;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = TrelloClone/Info.plist;
+				INFOPLIST_FILE = WeKan/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = WeKan;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UIStatusBarStyle = "";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.alfianlosari.TrelloClone;
+				PRODUCT_BUNDLE_IDENTIFIER = team.wekan.boards;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
@@ -360,22 +362,24 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_ASSET_PATHS = "\"TrelloClone/Preview Content\"";
-				DEVELOPMENT_TEAM = 5C2XD9H2JS;
+				DEVELOPMENT_ASSET_PATHS = "\"WeKan/Preview Content\"";
+				DEVELOPMENT_TEAM = 6XDFPM4SYN;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = TrelloClone/Info.plist;
+				INFOPLIST_FILE = WeKan/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = WeKan;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UIStatusBarStyle = "";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.alfianlosari.TrelloClone;
+				PRODUCT_BUNDLE_IDENTIFIER = team.wekan.boards;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
@@ -386,7 +390,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		8BE4D80C2755067A0028C75B /* Build configuration list for PBXProject "TrelloClone" */ = {
+		8BE4D80C2755067A0028C75B /* Build configuration list for PBXProject "WeKan" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				8BE4D81D2755067C0028C75B /* Debug */,
@@ -395,7 +399,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		8BE4D81F2755067C0028C75B /* Build configuration list for PBXNativeTarget "TrelloClone" */ = {
+		8BE4D81F2755067C0028C75B /* Build configuration list for PBXNativeTarget "WeKan" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				8BE4D8202755067C0028C75B /* Debug */,

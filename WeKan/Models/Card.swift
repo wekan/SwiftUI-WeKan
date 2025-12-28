@@ -1,8 +1,9 @@
 //
 //  Card.swift
-//  TrelloClone
+//  WeKan
 //
-//  Created by Alfian Losari on 11/29/21.
+//  Originally Created by Alfian Losari on 11/29/21.
+//  Modified for WeKan project by Lauri Ojansivu on 12/28/25.
 //
 
 import Foundation
@@ -43,7 +44,7 @@ class Card: NSObject, ObservableObject, Identifiable, Codable {
 
 extension Card: NSItemProviderWriting {
     
-    static let typeIdentifier = "com.alfianlosari.TrelloClone.Card"
+    static let typeIdentifier = "team.wekan.boards.Card"
     
     static var writableTypeIdentifiersForItemProvider: [String] {
         [typeIdentifier]
@@ -73,3 +74,4 @@ extension Card: NSItemProviderReading {
     }
     
 }
+

@@ -6,21 +6,21 @@
 	<array>
 		<dict>
 			<key>UTTypeDescription</key>
-			<string>com.alfianlosari.TrelloClone.Card</string>
+			<string>team.wekan.boards.Card</string>
 			<key>UTTypeIconFiles</key>
 			<array/>
 			<key>UTTypeIdentifier</key>
-			<string>com.alfianlosari.TrelloClone.Card</string>
+			<string>team.wekan.boards.Card</string>
 			<key>UTTypeTagSpecification</key>
 			<dict/>
 		</dict>
 		<dict>
 			<key>UTTypeDescription</key>
-			<string>com.alfianlosari.TrelloClone.BoardList</string>
+			<string>team.wekan.boards.BoardList</string>
 			<key>UTTypeIconFiles</key>
 			<array/>
 			<key>UTTypeIdentifier</key>
-			<string>com.alfianlosari.TrelloClone.BoardList</string>
+			<string>team.wekan.boards.BoardList</string>
 			<key>UTTypeTagSpecification</key>
 			<dict/>
 		</dict>

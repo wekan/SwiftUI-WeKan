@@ -1,8 +1,8 @@
-# Trello Clone iOS App - SwiftUI
+# WeKan iOS App - SwiftUI
 
-![Alt text](./promo.jpg?raw=true "SwiftUI Trello Clone iOS App")
+![Alt text](./promo.jpg?raw=true "SwiftUI WeKan iOS App")
 
-A Trello Clone App for iOS built with SwiftUI.
+A WeKan App for iOS built with SwiftUI.
 
 ## Features
 The app has several main features:
@@ -24,4 +24,4 @@ The app has several main features:
 - Build and run the project using Xcode 13 and iOS 15.
 
 ## Tutorial
-This project is based on the YouTube tutorial series that you can watch at Build a Trello Clone iOS App with SwiftUI[YouTube](https://youtu.be/Of_20rSjk7Y).
+This project is based on the YouTube tutorial series that you can watch at Build a WeKan iOS App with SwiftUI[YouTube](https://youtu.be/Of_20rSjk7Y).
